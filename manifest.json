@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "cfarfan.snap-preview",
+  "name": "Snap preview",
+  "version": "1.0.0",
+  "author": "cfarfan",
+  "description": "Shows where a dragged window will snap, like Windows Snap",
+  "kinds": [
+    "overlay"
+  ],
+  "entryPoints": {
+    "overlay": "Preview.qml"
+  }
+}
