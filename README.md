@@ -16,9 +16,9 @@ omarchy-shell shell summon cfarfan.snap-preview '{"monitor":"eDP-1","x":10,"y":3
 omarchy-shell shell hide cfarfan.snap-preview
 ```
 
-It was written for a Windows-style Snap Lua config (drag to an edge or corner, release to snap)
-that uses [hypr-dragevents](https://github.com/cfarfan/hypr-dragevents) to know when a drag ends.
-That config is not part of this repo.
+[omarchy-spaces](https://github.com/cfarfan/omarchy-spaces) drives it: its `snap.lua` snaps a
+window dragged to an edge or corner, using [hypr-dragevents](https://github.com/cfarfan/hypr-dragevents)
+to know when the drag ends.
 
 ## Install
 
